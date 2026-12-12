@@ -77,13 +77,13 @@ export const BUTTONS: Record<string, ButtonDef> = {
  * TVs ask whether to open them in the app or a browser.
  */
 export const APPS: Record<string, AppDef> = {
-  netflix: { name: "Netflix", activity: "netflix://", color: "#e50914" },
-  youtube: { name: "YouTube", activity: "vnd.youtube://", color: "#ff0000" },
-  youtube_music: { name: "YT Music", activity: "https://music.youtube.com", color: "#ff0000" },
-  prime_video: { name: "Prime Video", activity: "https://app.primevideo.com", color: "#00a8e1", badge: "prime" },
-  disney_plus: { name: "Disney+", activity: "https://www.disneyplus.com", color: "#113ccf", badge: "D+" },
-  hulu: { name: "Hulu", activity: "https://www.hulu.com", color: "#1ce783", text_color: "#0b0c0f", badge: "hulu" },
-  max: { name: "HBO Max", activity: "https://play.hbomax.com", color: "#000000" },
+  netflix: { name: "Parky", activity: " com.parky.app.http", color: "#e50914" },
+  youtube: { name: "SABC+", activity: "tv.sabcplus.vod", color: "#ff0000" },
+  youtube_music: { name: "VLC", activity: "org.videolan.vlc", color: "#ff0000" },
+  prime_video: { name: "DOWNLOADER", activity: "com.esaba.downloader", color: "#00a8e1", badge: "prime" },
+  disney_plus: { name: "YOUCINE", activity: "com.world.youcinetv", color: "#113ccf", badge: "D+" },
+  hulu: { name: "AK47", activity: "app.aksports.live", color: "#1ce783", text_color: "#0b0c0f", badge: "hulu" },
+  max: { name: "SPORTZFY", activity: "com.blaze.sportzfy", color: "#000000" },
   apple_tv: { name: "Apple TV", activity: "https://tv.apple.com", color: "#000000" },
   paramount_plus: { name: "Paramount+", activity: "https://www.paramountplus.com", color: "#0064ff" },
   peacock: { name: "Peacock", activity: "https://www.peacocktv.com", color: "#000000", badge: "P" },
@@ -94,5 +94,5 @@ export const APPS: Record<string, AppDef> = {
   google_tv: { name: "Google TV", activity: "com.google.android.videos", color: "#4285f4" },
 };
 
-export const DEFAULT_APPS = ["netflix", "youtube", "prime_video", "disney_plus"];
+export const DEFAULT_APPS = ["Parky", "SABC+", "AK47", "DOWNLOADER", "VLC", "YOUCINE", "SPORTZFY"];
 export const MEDIA_BUTTONS = ["rewind", "play_pause", "fast_forward"];
